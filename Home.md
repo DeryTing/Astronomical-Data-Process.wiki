@@ -5,4 +5,4 @@ Today I start my journey by installing NumPy, SciPy, AstroPy, AstroML, Matplotli
 3. use pip to install NumPy and SciPy by using the two files above: pip install [name or local file link]
 4. use pip to install any other related packages
 
-What a rainy day!
+What a sunny day!
