@@ -5,4 +5,4 @@ Today I start my journey by installing NumPy, SciPy, AstroPy, AstroML, Matplotli
 3. use pip to install NumPy and SciPy by using the two files above: pip install [name or local file link]
 4. use pip to install any other related packages
 
-What a sunny day! I'm gonna be a data scientist for Astronomy science, what a great subject(Astronomy). I finally can contribute to the fantastic journey to find the truth of this universe.
+What a sunny day! I'm gonna be a data scientist for Astronomy science, what a great subject(Astronomy). I finally can contribute to the fantastic journey to find the truth of this universe. But I need to remember that I'm still an engineer now, no matter what I wanna do later, I started as being an engineer.
